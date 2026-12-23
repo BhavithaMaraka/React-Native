@@ -1,5 +1,5 @@
 import { StyleSheet, Text, useColorScheme, View } from 'react-native'
-import { Link } from 'expo-router'
+import { Link } from 'expo-router'w
 import { Colors } from "../constants/Colors"
 import React from 'react'
 
